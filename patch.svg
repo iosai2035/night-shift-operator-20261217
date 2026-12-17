@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200"
+     viewBox="0 0 1200 1200" role="img"
+     aria-label="Night Shift Operator mission patch">
+  <title>Night Shift Operator — retro-futuristic mission patch</title>
+  <desc>Autonomous night-shift AI operator emblem: a headset-wearing robot
+        with a single amber visor eye, crescent moon, orbit ring and
+        satellite, inside a stitched circular patch.</desc>
+  <defs>
+    <clipPath id="field-clip">
+      <circle cx="600" cy="600" r="420"/>
+    </clipPath>
+    <path id="top-arc" d="M 146,600 A 454,454 0 0 1 1054,600"/>
+    <path id="bottom-arc" d="M 84,600 A 516,516 0 0 0 1116,600"/>
+  </defs>
+
+  <!-- card ground -->
+  <rect width="1200" height="1200" fill="#071426"/>
+
+  <!-- patch body + lettering band -->
+  <circle cx="600" cy="600" r="578" fill="#071426"
+          stroke="#F4E9D0" stroke-width="10"/>
+  <circle cx="600" cy="600" r="428" fill="none"
+          stroke="#F4E9D0" stroke-width="6"/>
+  <!-- embroidery stitching -->
+  <circle cx="600" cy="600" r="548" fill="none"
+          stroke="#FFB627" stroke-width="7" stroke-dasharray="20 14"
+          stroke-linecap="round"/>
+
+  <!-- central emblem, clipped to the field -->
+  <g clip-path="url(#field-clip)">
+    <circle cx="600" cy="600" r="420" fill="#071426"/>
+    <circle cx="300" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="343" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="386" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="429" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="472" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="515" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="558" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="601" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="644" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="687" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="730" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="773" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="816" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="859" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="902" cy="258" r="7.5" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="321" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="364" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="407" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="450" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="493" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="536" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="579" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="622" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="665" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="708" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="751" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="794" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="837" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="880" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="923" cy="292" r="6.7" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="300" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="343" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="386" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="429" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="472" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="515" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="558" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="601" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="644" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="687" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="730" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="773" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="816" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="859" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="902" cy="326" r="5.8" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="321" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="364" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="407" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="450" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="493" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="536" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="579" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="622" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="665" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="708" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="751" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="794" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="837" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="880" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="923" cy="360" r="5.0" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="300" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="343" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="386" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="429" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="472" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="515" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="558" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="601" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="644" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="687" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="730" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="773" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="816" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="859" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="902" cy="394" r="4.1" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="321" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="364" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="407" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="450" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="493" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="536" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="579" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="622" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="665" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="708" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="751" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="794" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="837" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="880" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="923" cy="428" r="3.2" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="300" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="343" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="386" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="429" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="472" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="515" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="558" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="601" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="644" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="687" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="730" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="773" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="816" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="859" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+      <circle cx="902" cy="462" r="2.4" fill="#1FB6A6" opacity="0.34"/>
+    
+      <mask id="crescent-cut">
+        <rect x="0" y="0" width="1200" height="1200" fill="white"/>
+        <circle cx="648" cy="428" r="252" fill="black"/>
+      </mask>
+      <circle cx="558" cy="472" r="288" fill="#FFB627"
+              mask="url(#crescent-cut)"/>
+    
+      <path d="M322.0,388.0 L328.2,421.8 L362.0,428.0 L328.2,434.2 L322.0,468.0 L315.8,434.2 L282.0,428.0 L315.8,421.8 Z" fill="#F4E9D0"/>
+      <path d="M878.0,300.0 L882.7,325.3 L908.0,330.0 L882.7,334.7 L878.0,360.0 L873.3,334.7 L848.0,330.0 L873.3,325.3 Z" fill="#FFB627"/>
+      <path d="M300.0,716.0 L304.0,738.0 L326.0,742.0 L304.0,746.0 L300.0,768.0 L296.0,746.0 L274.0,742.0 L296.0,738.0 Z" fill="#FFB627"/>
+    <rect x="130" y="862" width="940" height="26" rx="13" fill="#FFB627"/>
+      <rect x="216" y="904" width="768" height="26" rx="13" fill="#FF5A2A"/>
+      <rect x="308" y="946" width="584" height="26" rx="13" fill="#1FB6A6"/>
+    
+      <!-- antenna (rooted in the dome) + beacon star -->
+      <rect x="588" y="326" width="24" height="128" rx="12" fill="#F4E9D0"/>
+      <path d="M600.0,254.0 L607.2,292.8 L646.0,300.0 L607.2,307.2 L600.0,346.0 L592.8,307.2 L554.0,300.0 L592.8,292.8 Z" fill="#FF5A2A"/>
+      <!-- headset band: elliptical arc clearing the dome by ~24u -->
+      <path d="M 404,618 A 196,192 0 0 1 796,618" fill="none"
+            stroke="#FF5A2A" stroke-width="34" stroke-linecap="round"/>
+      <!-- head: bold dome silhouette -->
+      <path d="M 428,812 L 428,612 A 172,172 0 0 1 772,612 L 772,812
+               Q 772,852 732,852 L 468,852 Q 428,852 428,812 Z" fill="#F4E9D0"/>
+      <!-- ear cups (headset) -->
+      <rect x="372" y="596" width="72" height="150" rx="34" fill="#1FB6A6"/>
+      <rect x="756" y="596" width="72" height="150" rx="34" fill="#1FB6A6"/>
+      <circle cx="408" cy="671" r="17" fill="#071426"/>
+      <circle cx="792" cy="671" r="17" fill="#071426"/>
+      <!-- visor: night band across the face -->
+      <rect x="466" y="566" width="268" height="104" rx="52" fill="#071426"/>
+      <!-- the one awake eye: amber slit -->
+      <rect x="512" y="604" width="176" height="28" rx="14" fill="#FFB627"/>
+      <!-- mouth grille: three deliberate slots -->
+      <rect x="540" y="736" width="120" height="17" rx="8.5" fill="#071426"/>
+      <rect x="560" y="772" width="80" height="17" rx="8.5" fill="#071426"/>
+      <!-- chest badge: teal disc, amber star — the operator's own patch -->
+      <circle cx="600" cy="820" r="21" fill="#1FB6A6"/>
+      <path d="M600.0,807.0 L602.0,818.0 L613.0,820.0 L602.0,822.0 L600.0,833.0 L598.0,822.0 L587.0,820.0 L598.0,818.0 Z" fill="#FFB627"/>
+    
+      <g transform="rotate(-18 600 612)">
+        <ellipse cx="600" cy="612" rx="392" ry="128" fill="none"
+                 stroke="#1FB6A6" stroke-width="17"/>
+      </g>
+      <!-- satellite seated exactly on the ellipse (t = -30 deg), upper right -->
+      <g transform="translate(903 446) rotate(-18)">
+        <rect x="-78" y="-17" width="52" height="34" rx="6" fill="#1FB6A6"/>
+        <rect x="26" y="-17" width="52" height="34" rx="6" fill="#1FB6A6"/>
+        <rect x="-26" y="-30" width="52" height="60" rx="12" fill="#FF5A2A"/>
+        <circle cx="0" cy="0" r="11" fill="#F4E9D0"/>
+      </g>
+  </g>
+  <circle cx="600" cy="600" r="420" fill="none"
+          stroke="#F4E9D0" stroke-width="6"/>
+
+  <!-- arc lettering -->
+  <text font-family="'Arial Black', Arial, Helvetica, sans-serif" font-size="63" font-weight="900"
+        letter-spacing="7" fill="#F4E9D0">
+    <textPath href="#top-arc" startOffset="50%" text-anchor="middle">NIGHT SHIFT OPERATOR</textPath>
+  </text>
+  <text font-family="'Arial Black', Arial, Helvetica, sans-serif" font-size="63" font-weight="900"
+        letter-spacing="9" fill="#FFB627">
+    <textPath href="#bottom-arc" startOffset="50%" text-anchor="middle">AUTONOMOUS · EST. 03:00</textPath>
+  </text>
+  <!-- side separator stars between the two lines of lettering -->
+  <path d="M122.0,570.0 L126.7,595.3 L152.0,600.0 L126.7,604.7 L122.0,630.0 L117.3,604.7 L92.0,600.0 L117.3,595.3 Z" fill="#FF5A2A"/>
+  <path d="M1078.0,570.0 L1082.7,595.3 L1108.0,600.0 L1082.7,604.7 L1078.0,630.0 L1073.3,604.7 L1048.0,600.0 L1073.3,595.3 Z" fill="#FF5A2A"/>
+</svg>
